@@ -1,0 +1,7 @@
+google-genai
+langchain
+streamlit
+python-dotenv
+mysql-connector-python
+langchain-core
+langchain-google-genai
